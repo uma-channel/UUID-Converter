@@ -26,6 +26,9 @@ function #uuid:hex2int
 data get storage uuid: _.int
 ```
 
+## 新メソッド
+- by [@Triton365](https://github.com/Triton365)
+
 ## 対応バージョン
 **Minecraft JE 26.3 以降**
 
