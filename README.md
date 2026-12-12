@@ -27,7 +27,7 @@ data get storage uuid: _.int
 ```
 
 ## New Method
-- by @Triton365
+- by [@Triton365](https://github.com/Triton365)
 
 ## Supported Versions
 **Minecraft JE 26.3 or later**
