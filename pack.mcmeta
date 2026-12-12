@@ -1,0 +1,8 @@
+{
+    "pack":{
+        "description": "UUID Converter\nHyphenated hexadecimal ⇆ Int-array",
+        "pack_format": 121,
+        "min_format": 121,
+        "max_format": 2147483647
+    }
+}
