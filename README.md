@@ -22,12 +22,12 @@ data get storage uuid: _.hex
 data modify storage uuid: _.hex set value "aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa"
 function #uuid:hex2int
 
-# New Method
-- by @Triton365
-
 # Get result
 data get storage uuid: _.int
 ```
+
+## New Method
+- by @Triton365
 
 ## Supported Versions
 **Minecraft JE 26.3 or later**
